@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Casa Zitouna - Chefchaouen</title>
+    <meta name="description"
+        content="Discover nature hikes, waterfalls, culture and food experiences near Chefchaouen. Casa Zitouna - Gîte rural, maison d'hôtes." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- Header / Navbar -->
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="#" aria-label="Casa Zitouna home">
+                <span class="brand-logo" aria-hidden="true"></span>
+                <span class="brand-text">
+                    <span class="brand-name">Casa Zitouna</span>
+                    <span class="brand-subtitle" data-i18n="brand.subtitle">Gîte rural · Maison d'hôtes</span>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="site-menu">
+                <span class="nav-toggle-bar bar" aria-hidden="true"></span>
+                <span class="nav-toggle-bar bar" aria-hidden="true"></span>
+                <span class="nav-toggle-bar bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="site-menu nav-menu" id="site-menu" aria-label="Primary navigation">
+                <a class="nav-link" href="#activities" data-i18n="nav.activities">Activities</a>
+                <a class="nav-link" href="#reviews" data-i18n="nav.reviews">Reviews</a>
+                <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
+
+                <div class="language-switcher" aria-label="Select language">
+                    <button class="lang-btn active" type="button" data-lang="en">EN</button>
+                    <button class="lang-btn" type="button" data-lang="es">ES</button>
+                    <button class="lang-btn" type="button" data-lang="fr">FR</button>
+                    <button class="lang-btn" type="button" data-lang="ar">AR</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" aria-label="Casa Zitouna near Chefchaouen">
+            <div class="hero-media" role="img" aria-label="Colorful mountain landscape near Chefchaouen"></div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="container hero-content">
+                <span class="badge" data-i18n="hero.badge">Near Chefchaouen · Rif Mountains</span>
+                <h1 data-i18n="hero.title">Explore Blue Alleys, Waterfalls & Mountain Trails</h1>
+                <p data-i18n="hero.text">
+                    From the iconic blue medina to Talassemtane National Park and the Akchour waterfalls, Casa
+                    Zitouna places you at the heart of Northern Morocco's nature and culture.
+                </p>
+                <div class="button-row">
+                    <a href="#activities" class="button button-primary" data-i18n="hero.ctaActivities">See
+                        Activities</a>
+                    <a href="#contact" class="button button-ghost" data-i18n="hero.ctaBooking">Book Your Stay</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities -->
+        <section id="activities" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="activities.title">Top Activities Around Chefchaouen</h2>
+                    <p data-i18n="activities.subtitle">All within easy reach from Casa Zitouna</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="card activity-card">
+                        <img class="card-image" src="images/akchour-waterfall-and-gods-bridge-1000x600-1.jpeg"
+                            alt="Akchour waterfall and mountain pools" />
+                        <div class="card-body">
+                            <div class="chip-row">
+                                <span class="chip" data-i18n="activity.akchour.tag1">Hiking</span>
+                                <span class="chip" data-i18n="activity.akchour.tag2">Swimming spots</span>
+                                <span class="chip" data-i18n="activity.akchour.tag3">Nature</span>
+                            </div>
+                            <h3 data-i18n="activity.akchour.title">Akchour Waterfalls & God's Bridge</h3>
+                            <p data-i18n="activity.akchour.text">
+                                Legendary turquoise pools, forest trails and a natural rock arch. A must-do day trip for
+                                hikers and nature lovers.
+                            </p>
+                            <a class="text-link" href="#contact" data-i18n="activity.akchour.link">Ask us about
+                                transport</a>
+                        </div>
+                    </article>
+
+                    <article class="card activity-card">
+                        <img class="card-image" src="images/Talassemtane.jpeg"
+                            alt="Talassemtane National Park mountain landscape" />
+                        <div class="card-body">
+                            <div class="chip-row">
+                                <span class="chip" data-i18n="activity.talassemtane.tag1">National Park</span>
+                                <span class="chip" data-i18n="activity.talassemtane.tag2">Cedars & firs</span>
+                                <span class="chip" data-i18n="activity.talassemtane.tag3">Wild vistas</span>
+                            </div>
+                            <h3 data-i18n="activity.talassemtane.title">Talassemtane National Park</h3>
+                            <p data-i18n="activity.talassemtane.text">
+                                Explore Rif mountain landscapes, river gorges and villages by foot with routes for all
+                                levels.
+                            </p>
+                            <a class="text-link" href="#contact" data-i18n="activity.talassemtane.link">Trail tips &
+                                guides</a>
+                        </div>
+                    </article>
+
+                    <article class="card activity-card">
+                        <img class="card-image" src="images/Spanish-Mosque_3.png"
+                            alt="Spanish Mosque viewpoint above Chefchaouen" />
+                        <div class="card-body">
+                            <div class="chip-row">
+                                <span class="chip" data-i18n="activity.mosque.tag1">Sunset</span>
+                                <span class="chip" data-i18n="activity.mosque.tag2">Short hike</span>
+                                <span class="chip" data-i18n="activity.mosque.tag3">City view</span>
+                            </div>
+                            <h3 data-i18n="activity.mosque.title">Spanish Mosque & Ras El-Maa</h3>
+                            <p data-i18n="activity.mosque.text">
+                                Stroll by the Ras El-Maa spring, then hike up for the classic sunset panorama over the
+                                blue city.
+                            </p>
+                            <a class="text-link" href="#contact" data-i18n="activity.mosque.link">Best times to go</a>
+                        </div>
+                    </article>
+
+                    <article class="card activity-card">
+                        <img class="card-image" src="images/medina.jpg" alt="Blue medina street in Chefchaouen" />
+                        <div class="card-body">
+                            <div class="chip-row">
+                                <span class="chip" data-i18n="activity.medina.tag1">Culture</span>
+                                <span class="chip" data-i18n="activity.medina.tag2">Architecture</span>
+                                <span class="chip" data-i18n="activity.medina.tag3">Photography</span>
+                            </div>
+                            <h3 data-i18n="activity.medina.title">Kasbah Museum & Blue Medina</h3>
+                            <p data-i18n="activity.medina.text">
+                                Wander blue-washed alleys, artisan shops and the Kasbah's tranquil gardens and tower.
+                            </p>
+                            <a class="text-link" href="#contact" data-i18n="activity.medina.link">Guided medina
+                                tours</a>
+                        </div>
+                    </article>
+
+                    <article class="card activity-card">
+                        <img class="card-image" src="images/dkbohv3bonsevyfhtthf.jpg"
+                            alt="Mountain trail near Chefchaouen" />
+                        <div class="card-body">
+                            <div class="chip-row">
+                                <span class="chip" data-i18n="activity.kelaa.tag1">Full-day hike</span>
+                                <span class="chip" data-i18n="activity.kelaa.tag2">Panoramic views</span>
+                                <span class="chip" data-i18n="activity.kelaa.tag3">Adventure</span>
+                            </div>
+                            <h3 data-i18n="activity.kelaa.title">Hike Jebel El-Kelaa</h3>
+                            <p data-i18n="activity.kelaa.text">
+                                Challenge yourself on a rewarding mountain route with sweeping views over Chefchaouen
+                                and the Rif.
+                            </p>
+                            <a class="text-link" href="#contact" data-i18n="activity.kelaa.link">Route advice</a>
+                        </div>
+                    </article>
+
+                    <article class="card activity-card">
+                        <img class="card-image" src="images/food.jpg" alt="Traditional local food near Chefchaouen" />
+                        <div class="card-body">
+                            <div class="chip-row">
+                                <span class="chip" data-i18n="activity.food.tag1">Food tour</span>
+                                <span class="chip" data-i18n="activity.food.tag2">Goat cheese</span>
+                                <span class="chip" data-i18n="activity.food.tag3">Cooking</span>
+                            </div>
+                            <h3 data-i18n="activity.food.title">Local Tastes & Workshops</h3>
+                            <p data-i18n="activity.food.text">
+                                Sample Chaouen's famed goat cheese (jben), join a cooking class or visit nearby rural
+                                cooperatives.
+                            </p>
+                            <a class="text-link" href="#contact" data-i18n="activity.food.link">Ask for
+                                recommendations</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practical Info Band -->
+        <section class="section section-compact" aria-label="Practical travel information">
+            <div class="container">
+                <div class="info-band">
+                    <p>
+                        <strong data-i18n="info.goodTitle">Good to know:</strong>
+                        <span data-i18n="info.goodText">Start early in summer for hikes, bring water and sun protection.
+                            Some trails have streams, so light trekking shoes or sandals that can get wet are
+                            helpful.</span>
+                    </p>
+                    <p>
+                        <strong data-i18n="info.helpTitle">We can help:</strong>
+                        <span data-i18n="info.helpText">Casa Zitouna can arrange local guides, taxis/grand taxis, group
+                            tours and tailored itineraries on request.</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="reviews.title">Guest Reviews</h2>
+                    <p data-i18n="reviews.subtitle">What travelers say about Casa Zitouna</p>
+                </div>
+
+                <div class="review-grid">
+                    <article class="card review-card">
+                        <div class="review-top">
+                            <div class="avatar avatar-shirley" aria-hidden="true"></div>
+                            <div class="review-meta">
+                                <strong>Shirley</strong>
+                                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            </div>
+                            <time data-i18n="review.shirley.location">Ellesmere Port, United Kingdom</time>
+                        </div>
+                        <p class="review-text" data-i18n="review.shirley.text">
+                            Beautiful location and hospitality was amazing, felt totally relaxed and would recommend to
+                            anyone who wants a quiet experience, will definitely go again on my next trip to Morocco and
+                            recommend to friends, thank you.
+                        </p>
+                    </article>
+
+                    <article class="card review-card">
+                        <div class="review-top">
+                            <div class="avatar avatar-vincent" aria-hidden="true"></div>
+                            <div class="review-meta">
+                                <strong>Vincent</strong>
+                                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            </div>
+                            <time data-i18n="review.vincent.location">Argenton-sur-Creuse, France</time>
+                        </div>
+                        <p class="review-text" data-i18n="review.vincent.text">
+                            Nous sommes très bien accueillis par Soufian, qui est très prévenant et soucieux de votre
+                            confort. Les repas sont délicieux et l'endroit confortable. À recommander.
+                        </p>
+                    </article>
+
+                    <article class="card review-card">
+                        <div class="review-top">
+                            <div class="avatar avatar-faical" aria-hidden="true"></div>
+                            <div class="review-meta">
+                                <strong>Faiçal</strong>
+                                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            </div>
+                            <time data-i18n="review.faical.location">Miami, Florida</time>
+                        </div>
+                        <p class="review-text" data-i18n="review.faical.text">
+                            I can't say enough good things about this place. The photos don't do it justice. It's very
+                            comfy. Soufian's natural hospitality makes things all the way better. He is very kind,
+                            helpful and tactful as well. He loves cooking for people and makes delicious dishes. The
+                            breakfast was also a real treat. Don't hesitate to book this place. I will certainly come
+                            back often.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="info-band info-band-small">
+                    <p>
+                        <strong data-i18n="reviews.tipTitle">Tip:</strong>
+                        <span data-i18n="reviews.tipText">Want your review featured? Send us a note with your booking
+                            name and travel dates.</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Booking -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="contact.title">Contact & Booking</h2>
+                    <p data-i18n="contact.subtitle">We reply in English, Español, Français & العربية</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="panel contact-card">
+                        <h3>Casa Zitouna</h3>
+                        <p class="address" data-i18n="contact.address">Near Chefchaouen, Morocco · Rif Mountains</p>
+                        <p class="muted" data-i18n="contact.businessType">Gîte rural · Maison d'hôtes</p>
+                    </div>
+
+                    <div class="panel contact-card">
+                        <h3 data-i18n="form.title">Request your stay</h3>
+                        <form class="booking-form" action="#" method="post">
+                            <label for="name" data-i18n="form.name">Name</label>
+                            <input id="name" required name="name" placeholder="Your name"
+                                data-i18n-placeholder="form.namePlaceholder" />
+
+                            <label for="email" data-i18n="form.email">Email</label>
+                            <input id="email" required type="email" name="email" placeholder="you@example.com"
+                                data-i18n-placeholder="form.emailPlaceholder" />
+
+                            <label for="message" data-i18n="form.message">Message</label>
+                            <textarea id="message" name="message" placeholder="Dates, number of guests, questions..."
+                                data-i18n-placeholder="form.messagePlaceholder"></textarea>
+
+                            <button class="button button-primary" type="submit" data-i18n="form.submit">Send
+                                request</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <small>
+                <span data-i18n="footer.prefix">©</span>
+                <span id="year"></span>
+                <span data-i18n="footer.text">Casa Zitouna. All rights reserved.</span>
+            </small>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
