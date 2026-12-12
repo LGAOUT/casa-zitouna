@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Casa Zitouna">
+  <rect width="64" height="64" rx="12" fill="#f7efe2"/>
+  <path d="M12 38 32 17l20 21v14H12z" fill="#b85f3f"/>
+  <path d="M20 52V36l12-12 12 12v16z" fill="#fff8ed"/>
+  <path d="M28 52V39h8v13z" fill="#68764a"/>
+  <circle cx="46" cy="18" r="6" fill="#d8b783"/>
+  <path d="M16 52h36" stroke="#3f4b2c" stroke-width="4" stroke-linecap="round"/>
+</svg>

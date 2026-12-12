@@ -4,19 +4,44 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Casa Zitouna - Chefchaouen</title>
+    <title data-i18n="meta.title">Casa Zitouna - Rural Guesthouse near Chefchaouen</title>
     <meta name="description"
-        content="Discover nature hikes, waterfalls, culture and food experiences near Chefchaouen. Casa Zitouna - Gîte rural, maison d'hôtes." />
+        content="Casa Zitouna is a warm rural guesthouse near Chefchaouen, Morocco, with mountain views, home cooking, hikes, waterfalls and easy access to the blue medina." />
+    <!--
+        BEFORE PUBLISHING, replace these placeholders:
+        - SITE_URL (og:url, og:image)          -> the live site address, e.g. https://example.com/
+        - wa.me links (2x)                      -> add Soufian's number: https://wa.me/2126XXXXXXXX?text=...
+        - Formspree action                      -> https://formspree.io/f/<your-form-id>
+        - mailto address                        -> real email
+        - Instagram / Facebook footer links     -> real profile URLs
+        - Rate line + room facts (see "rate-note" and "house-facts" comments)
+        Translations (ES / FR / AR) live in index.js. English is read from this file.
+    -->
+    <meta property="og:title" content="Casa Zitouna - Rural Guesthouse near Chefchaouen" />
+    <meta property="og:description"
+        content="Stay near Chefchaouen for Rif Mountain hikes, Akchour waterfalls, home-cooked meals and peaceful country hospitality with Soufian." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://SITE_URL/" />
+    <meta property="og:image" content="https://SITE_URL/images/hero.webp" />
+    <meta property="og:image:width" content="1440" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="ar_MA" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#b85f3f" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="images/hero.webp" type="image/webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=DM+Sans:wght@300;400;500;700&family=Playfair+Display:wght@700&family=Tajawal:wght@400;500;700&display=swap"
         rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-    <!-- Header / Navbar -->
     <header class="site-header">
         <div class="container nav">
             <a class="brand" href="#" aria-label="Casa Zitouna home">
@@ -29,285 +54,422 @@
 
             <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"
                 aria-controls="site-menu">
-                <span class="nav-toggle-bar bar" aria-hidden="true"></span>
-                <span class="nav-toggle-bar bar" aria-hidden="true"></span>
-                <span class="nav-toggle-bar bar" aria-hidden="true"></span>
+                <span class="nav-toggle-bar" aria-hidden="true"></span>
+                <span class="nav-toggle-bar" aria-hidden="true"></span>
+                <span class="nav-toggle-bar" aria-hidden="true"></span>
             </button>
 
-            <nav class="site-menu nav-menu" id="site-menu" aria-label="Primary navigation">
+            <nav class="site-menu" id="site-menu" aria-label="Primary navigation">
                 <a class="nav-link" href="#activities" data-i18n="nav.activities">Activities</a>
+                <a class="nav-link" href="#house" data-i18n="nav.house">The House</a>
                 <a class="nav-link" href="#reviews" data-i18n="nav.reviews">Reviews</a>
-                <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
+                <a class="nav-link" href="#location" data-i18n="nav.location">Location</a>
+                <a class="nav-link nav-link-cta" href="#contact" data-i18n="nav.book">Book</a>
 
-                <div class="language-switcher" aria-label="Select language">
-                    <button class="lang-btn active" type="button" data-lang="en">EN</button>
-                    <button class="lang-btn" type="button" data-lang="es">ES</button>
-                    <button class="lang-btn" type="button" data-lang="fr">FR</button>
-                    <button class="lang-btn" type="button" data-lang="ar">AR</button>
+                <div class="lang-switcher" role="group" aria-label="Language">
+                    <button class="lang-btn" type="button" data-lang="en" lang="en" aria-pressed="true"
+                        title="English">EN</button>
+                    <button class="lang-btn" type="button" data-lang="es" lang="es" aria-pressed="false"
+                        title="Español">ES</button>
+                    <button class="lang-btn" type="button" data-lang="fr" lang="fr" aria-pressed="false"
+                        title="Français">FR</button>
+                    <button class="lang-btn" type="button" data-lang="ar" lang="ar" aria-pressed="false"
+                        title="العربية">AR</button>
                 </div>
             </nav>
         </div>
     </header>
 
     <main>
-        <!-- Hero -->
         <section class="hero" aria-label="Casa Zitouna near Chefchaouen">
-            <div class="hero-media" role="img" aria-label="Colorful mountain landscape near Chefchaouen"></div>
+            <div class="hero-media" role="img"
+                aria-label="Casa Zitouna terrace with wicker chairs and olive-covered Rif hills"></div>
             <div class="hero-overlay" aria-hidden="true"></div>
             <div class="container hero-content">
                 <span class="badge" data-i18n="hero.badge">Near Chefchaouen · Rif Mountains</span>
-                <h1 data-i18n="hero.title">Explore Blue Alleys, Waterfalls & Mountain Trails</h1>
-                <p data-i18n="hero.text">
-                    From the iconic blue medina to Talassemtane National Park and the Akchour waterfalls, Casa
-                    Zitouna places you at the heart of Northern Morocco's nature and culture.
-                </p>
+                <h1 data-i18n="hero.title">Slow mountain stays beside Morocco's blue city</h1>
+                <p data-i18n="hero.text">Casa Zitouna is a peaceful rural guesthouse for blue medina days, Akchour
+                    waterfalls, Talassemtane trails and generous home-cooked meals with Soufian.</p>
                 <div class="button-row">
-                    <a href="#activities" class="button button-primary" data-i18n="hero.ctaActivities">See
-                        Activities</a>
-                    <a href="#contact" class="button button-ghost" data-i18n="hero.ctaBooking">Book Your Stay</a>
+                    <a href="#contact" class="button button-primary" data-i18n="hero.book">Book Your Stay</a>
+                    <a href="#activities" class="button button-ghost" data-i18n="hero.activities">See Activities</a>
                 </div>
             </div>
         </section>
 
-        <!-- Activities -->
         <section id="activities" class="section">
             <div class="container">
                 <div class="section-header">
-                    <h2 data-i18n="activities.title">Top Activities Around Chefchaouen</h2>
-                    <p data-i18n="activities.subtitle">All within easy reach from Casa Zitouna</p>
+                    <span class="eyebrow" data-i18n="act.eyebrow">Explore</span>
+                    <h2 data-i18n="act.title">Top activities around Chefchaouen</h2>
+                    <p data-i18n="act.subtitle">Nature, food and blue-city culture within easy reach from Casa
+                        Zitouna.</p>
                 </div>
 
                 <div class="card-grid">
                     <article class="card activity-card">
-                        <img class="card-image" src="images/akchour-waterfall-and-gods-bridge-1000x600-1.jpeg"
-                            alt="Akchour waterfall and mountain pools" />
+                        <img class="card-image" src="images/akchour-waterfall-and-gods-bridge-1000x600-1.webp"
+                            alt="Akchour waterfall and mountain pools" width="1000" height="600" loading="lazy"
+                            decoding="async" />
                         <div class="card-body">
                             <div class="chip-row">
-                                <span class="chip" data-i18n="activity.akchour.tag1">Hiking</span>
-                                <span class="chip" data-i18n="activity.akchour.tag2">Swimming spots</span>
-                                <span class="chip" data-i18n="activity.akchour.tag3">Nature</span>
+                                <span class="chip" data-i18n="akchour.tag1">Hiking</span>
+                                <span class="chip" data-i18n="akchour.tag2">Swimming spots</span>
+                                <span class="chip" data-i18n="akchour.tag3">Nature</span>
                             </div>
-                            <h3 data-i18n="activity.akchour.title">Akchour Waterfalls & God's Bridge</h3>
-                            <p data-i18n="activity.akchour.text">
-                                Legendary turquoise pools, forest trails and a natural rock arch. A must-do day trip for
-                                hikers and nature lovers.
-                            </p>
-                            <a class="text-link" href="#contact" data-i18n="activity.akchour.link">Ask us about
-                                transport</a>
+                            <h3 data-i18n="akchour.title">Akchour Waterfalls &amp; God's Bridge</h3>
+                            <p data-i18n="akchour.text">Turquoise pools, forest trails and a natural rock arch. A
+                                must-do day trip for hikers and nature lovers.</p>
+                            <dl class="activity-meta">
+                                <div><dt data-i18n="meta.duration">Duration</dt><dd data-i18n="dur.4to6">4–6 hours</dd></div>
+                                <div><dt data-i18n="meta.difficulty">Difficulty</dt><dd data-i18n="diff.moderate">Moderate</dd></div>
+                                <div><dt data-i18n="meta.guide">Guide</dt><dd data-i18n="guide.optional">Optional</dd></div>
+                            </dl>
+                            <a class="text-link" href="#contact" data-i18n="akchour.link">Ask us about transport</a>
                         </div>
                     </article>
 
                     <article class="card activity-card">
-                        <img class="card-image" src="images/Talassemtane.jpeg"
-                            alt="Talassemtane National Park mountain landscape" />
+                        <img class="card-image" src="images/Talassemtane.webp"
+                            alt="Talassemtane National Park mountain landscape" width="900" height="507"
+                            loading="lazy" decoding="async" />
                         <div class="card-body">
                             <div class="chip-row">
-                                <span class="chip" data-i18n="activity.talassemtane.tag1">National Park</span>
-                                <span class="chip" data-i18n="activity.talassemtane.tag2">Cedars & firs</span>
-                                <span class="chip" data-i18n="activity.talassemtane.tag3">Wild vistas</span>
+                                <span class="chip" data-i18n="tala.tag1">National Park</span>
+                                <span class="chip" data-i18n="tala.tag2">Cedars &amp; firs</span>
+                                <span class="chip" data-i18n="tala.tag3">Wild vistas</span>
                             </div>
-                            <h3 data-i18n="activity.talassemtane.title">Talassemtane National Park</h3>
-                            <p data-i18n="activity.talassemtane.text">
-                                Explore Rif mountain landscapes, river gorges and villages by foot with routes for all
-                                levels.
-                            </p>
-                            <a class="text-link" href="#contact" data-i18n="activity.talassemtane.link">Trail tips &
-                                guides</a>
+                            <h3 data-i18n="tala.title">Talassemtane National Park</h3>
+                            <p data-i18n="tala.text">Explore Rif mountain landscapes, river gorges and villages by foot
+                                with routes for all levels.</p>
+                            <dl class="activity-meta">
+                                <div><dt data-i18n="meta.duration">Duration</dt><dd data-i18n="dur.halfFull">Half or full day</dd></div>
+                                <div><dt data-i18n="meta.difficulty">Difficulty</dt><dd data-i18n="diff.easyStrenuous">Easy to strenuous</dd></div>
+                                <div><dt data-i18n="meta.guide">Guide</dt><dd data-i18n="guide.advised">Advised</dd></div>
+                            </dl>
+                            <a class="text-link" href="#contact" data-i18n="tala.link">Trail tips &amp; guides</a>
                         </div>
                     </article>
 
                     <article class="card activity-card">
-                        <img class="card-image" src="images/Spanish-Mosque_3.png"
-                            alt="Spanish Mosque viewpoint above Chefchaouen" />
+                        <img class="card-image" src="images/Spanish-Mosque_3.webp"
+                            alt="Spanish Mosque viewpoint above Chefchaouen" width="699" height="478" loading="lazy"
+                            decoding="async" />
                         <div class="card-body">
                             <div class="chip-row">
-                                <span class="chip" data-i18n="activity.mosque.tag1">Sunset</span>
-                                <span class="chip" data-i18n="activity.mosque.tag2">Short hike</span>
-                                <span class="chip" data-i18n="activity.mosque.tag3">City view</span>
+                                <span class="chip" data-i18n="mosque.tag1">Sunset</span>
+                                <span class="chip" data-i18n="mosque.tag2">Short hike</span>
+                                <span class="chip" data-i18n="mosque.tag3">City view</span>
                             </div>
-                            <h3 data-i18n="activity.mosque.title">Spanish Mosque & Ras El-Maa</h3>
-                            <p data-i18n="activity.mosque.text">
-                                Stroll by the Ras El-Maa spring, then hike up for the classic sunset panorama over the
-                                blue city.
-                            </p>
-                            <a class="text-link" href="#contact" data-i18n="activity.mosque.link">Best times to go</a>
+                            <h3 data-i18n="mosque.title">Spanish Mosque &amp; Ras El-Maa</h3>
+                            <p data-i18n="mosque.text">Stroll by the Ras El-Maa spring, then hike up for the classic
+                                sunset panorama over the blue city.</p>
+                            <dl class="activity-meta">
+                                <div><dt data-i18n="meta.duration">Duration</dt><dd data-i18n="dur.1to2">1.5–2 hours</dd></div>
+                                <div><dt data-i18n="meta.difficulty">Difficulty</dt><dd data-i18n="diff.easy">Easy</dd></div>
+                                <div><dt data-i18n="meta.guide">Guide</dt><dd data-i18n="guide.notNeeded">Not needed</dd></div>
+                            </dl>
+                            <a class="text-link" href="#contact" data-i18n="mosque.link">Best times to go</a>
                         </div>
                     </article>
 
                     <article class="card activity-card">
-                        <img class="card-image" src="images/medina.jpg" alt="Blue medina street in Chefchaouen" />
+                        <img class="card-image" src="images/medina.webp" alt="Blue medina street in Chefchaouen"
+                            width="360" height="240" loading="lazy" decoding="async" />
                         <div class="card-body">
                             <div class="chip-row">
-                                <span class="chip" data-i18n="activity.medina.tag1">Culture</span>
-                                <span class="chip" data-i18n="activity.medina.tag2">Architecture</span>
-                                <span class="chip" data-i18n="activity.medina.tag3">Photography</span>
+                                <span class="chip" data-i18n="medina.tag1">Culture</span>
+                                <span class="chip" data-i18n="medina.tag2">Architecture</span>
+                                <span class="chip" data-i18n="medina.tag3">Photography</span>
                             </div>
-                            <h3 data-i18n="activity.medina.title">Kasbah Museum & Blue Medina</h3>
-                            <p data-i18n="activity.medina.text">
-                                Wander blue-washed alleys, artisan shops and the Kasbah's tranquil gardens and tower.
-                            </p>
-                            <a class="text-link" href="#contact" data-i18n="activity.medina.link">Guided medina
-                                tours</a>
+                            <h3 data-i18n="medina.title">Kasbah Museum &amp; Blue Medina</h3>
+                            <p data-i18n="medina.text">Wander blue-washed alleys, artisan shops and the Kasbah's
+                                tranquil gardens and tower.</p>
+                            <dl class="activity-meta">
+                                <div><dt data-i18n="meta.duration">Duration</dt><dd data-i18n="dur.2to4">2–4 hours</dd></div>
+                                <div><dt data-i18n="meta.difficulty">Difficulty</dt><dd data-i18n="diff.easy">Easy</dd></div>
+                                <div><dt data-i18n="meta.guide">Guide</dt><dd data-i18n="guide.optional">Optional</dd></div>
+                            </dl>
+                            <a class="text-link" href="#contact" data-i18n="medina.link">Guided medina tours</a>
                         </div>
                     </article>
 
                     <article class="card activity-card">
-                        <img class="card-image" src="images/dkbohv3bonsevyfhtthf.jpg"
-                            alt="Mountain trail near Chefchaouen" />
+                        <img class="card-image" src="images/dkbohv3bonsevyfhtthf.webp"
+                            alt="Mountain trail near Chefchaouen" width="900" height="507" loading="lazy"
+                            decoding="async" />
                         <div class="card-body">
                             <div class="chip-row">
-                                <span class="chip" data-i18n="activity.kelaa.tag1">Full-day hike</span>
-                                <span class="chip" data-i18n="activity.kelaa.tag2">Panoramic views</span>
-                                <span class="chip" data-i18n="activity.kelaa.tag3">Adventure</span>
+                                <span class="chip" data-i18n="kelaa.tag1">Full-day hike</span>
+                                <span class="chip" data-i18n="kelaa.tag2">Panoramic views</span>
+                                <span class="chip" data-i18n="kelaa.tag3">Adventure</span>
                             </div>
-                            <h3 data-i18n="activity.kelaa.title">Hike Jebel El-Kelaa</h3>
-                            <p data-i18n="activity.kelaa.text">
-                                Challenge yourself on a rewarding mountain route with sweeping views over Chefchaouen
-                                and the Rif.
-                            </p>
-                            <a class="text-link" href="#contact" data-i18n="activity.kelaa.link">Route advice</a>
+                            <h3 data-i18n="kelaa.title">Hike Jebel El-Kelaa</h3>
+                            <p data-i18n="kelaa.text">A rewarding mountain route with wide views over Chefchaouen and
+                                the Rif for confident walkers.</p>
+                            <dl class="activity-meta">
+                                <div><dt data-i18n="meta.duration">Duration</dt><dd data-i18n="dur.5to7">5–7 hours</dd></div>
+                                <div><dt data-i18n="meta.difficulty">Difficulty</dt><dd data-i18n="diff.strenuous">Strenuous</dd></div>
+                                <div><dt data-i18n="meta.guide">Guide</dt><dd data-i18n="guide.advised">Advised</dd></div>
+                            </dl>
+                            <a class="text-link" href="#contact" data-i18n="kelaa.link">Route advice</a>
                         </div>
                     </article>
 
                     <article class="card activity-card">
-                        <img class="card-image" src="images/food.jpg" alt="Traditional local food near Chefchaouen" />
+                        <img class="card-image" src="images/food.webp" alt="Traditional local food near Chefchaouen"
+                            width="1600" height="1200" loading="lazy" decoding="async" />
                         <div class="card-body">
                             <div class="chip-row">
-                                <span class="chip" data-i18n="activity.food.tag1">Food tour</span>
-                                <span class="chip" data-i18n="activity.food.tag2">Goat cheese</span>
-                                <span class="chip" data-i18n="activity.food.tag3">Cooking</span>
+                                <span class="chip" data-i18n="food.tag1">Food tour</span>
+                                <span class="chip" data-i18n="food.tag2">Goat cheese</span>
+                                <span class="chip" data-i18n="food.tag3">Cooking</span>
                             </div>
-                            <h3 data-i18n="activity.food.title">Local Tastes & Workshops</h3>
-                            <p data-i18n="activity.food.text">
-                                Sample Chaouen's famed goat cheese (jben), join a cooking class or visit nearby rural
-                                cooperatives.
-                            </p>
-                            <a class="text-link" href="#contact" data-i18n="activity.food.link">Ask for
-                                recommendations</a>
+                            <h3 data-i18n="food.title">Local Tastes &amp; Workshops</h3>
+                            <p data-i18n="food.text">Sample Chaouen's famed goat cheese, join a cooking class or visit
+                                nearby rural cooperatives.</p>
+                            <dl class="activity-meta">
+                                <div><dt data-i18n="meta.duration">Duration</dt><dd data-i18n="dur.2to3">2–3 hours</dd></div>
+                                <div><dt data-i18n="meta.difficulty">Difficulty</dt><dd data-i18n="diff.easy">Easy</dd></div>
+                                <div><dt data-i18n="meta.guide">Guide</dt><dd data-i18n="guide.optional">Optional</dd></div>
+                            </dl>
+                            <a class="text-link" href="#contact" data-i18n="food.link">Ask for recommendations</a>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- Practical Info Band -->
         <section class="section section-compact" aria-label="Practical travel information">
             <div class="container">
                 <div class="info-band">
-                    <p>
-                        <strong data-i18n="info.goodTitle">Good to know:</strong>
-                        <span data-i18n="info.goodText">Start early in summer for hikes, bring water and sun protection.
-                            Some trails have streams, so light trekking shoes or sandals that can get wet are
-                            helpful.</span>
-                    </p>
-                    <p>
-                        <strong data-i18n="info.helpTitle">We can help:</strong>
-                        <span data-i18n="info.helpText">Casa Zitouna can arrange local guides, taxis/grand taxis, group
-                            tours and tailored itineraries on request.</span>
-                    </p>
+                    <p><strong data-i18n="info.goodTitle">Good to know:</strong> <span data-i18n="info.goodText">Start
+                            early in summer for hikes, bring water and sun protection. Some trails have streams, so
+                            light trekking shoes or sandals that can get wet are helpful.</span></p>
+                    <p><strong data-i18n="info.helpTitle">We can help:</strong> <span data-i18n="info.helpText">Casa
+                            Zitouna can arrange local guides, taxis, group tours and tailored itineraries on
+                            request.</span></p>
                 </div>
             </div>
         </section>
 
-        <!-- Reviews -->
+        <section id="house" class="section section-warm">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow" data-i18n="house.eyebrow">The House</span>
+                    <h2 data-i18n="house.title">A calm base between olive trees and the Rif</h2>
+                    <p data-i18n="house.subtitle">Simple, welcoming and close to the routes travelers come north to
+                        discover.</p>
+                </div>
+
+                <div class="house-layout">
+                    <div class="photo-stack">
+                        <img class="photo-main" src="images/casa.webp"
+                            alt="Casa Zitouna terrace with wicker chairs, a grill and olive hills behind" width="1440"
+                            height="1080" loading="lazy" decoding="async" />
+                        <!-- Add more real property photos here (bedroom, breakfast, view) as they become available -->
+                        <div class="photo-pair">
+                            <img src="images/food.webp" alt="Traditional Moroccan meal served at Casa Zitouna"
+                                width="1600" height="1200" loading="lazy" decoding="async" />
+                        </div>
+                    </div>
+
+                    <div class="house-copy">
+                        <h3 data-i18n="house.hostTitle">Your host, Soufian</h3>
+                        <p data-i18n="house.hostP1">Soufian welcomes guests with the easy rhythm of a family house:
+                            helpful local advice, flexible plans, mountain meals and quiet evenings after a day
+                            outside.</p>
+                        <p data-i18n="house.hostP2">Ask about local guides, taxis, grand taxis, market stops, medina
+                            walks and the best time to leave for Akchour or Talassemtane.</p>
+                        <!-- house-facts: fill in real numbers, then uncomment.
+                        <ul class="house-facts">
+                            <li><strong>X</strong> rooms</li>
+                            <li>Up to <strong>X</strong> guests</li>
+                        </ul>
+                        -->
+                    </div>
+                </div>
+
+                <ul class="amenities-grid" aria-label="Casa Zitouna amenities">
+                    <li class="amenity"><span aria-hidden="true">📶</span><strong
+                            data-i18n="amen.wifi">Wi-Fi</strong><small data-i18n="amen.wifiText">Plan onward travel
+                            with ease</small></li>
+                    <li class="amenity"><span aria-hidden="true">☕</span><strong data-i18n="amen.breakfast">Breakfast
+                            included</strong><small data-i18n="amen.breakfastText">Fresh local mornings</small></li>
+                    <li class="amenity"><span aria-hidden="true">🚗</span><strong data-i18n="amen.parking">Private
+                            parking</strong><small data-i18n="amen.parkingText">Space on site for your car</small></li>
+                    <li class="amenity"><span aria-hidden="true">🚿</span><strong data-i18n="amen.shower">Hot
+                            shower</strong><small data-i18n="amen.showerText">After a long day on the trails</small>
+                    </li>
+                    <li class="amenity"><span aria-hidden="true">⛰️</span><strong data-i18n="amen.view">Mountain
+                            view</strong><small data-i18n="amen.viewText">Olive hills and the Rif</small></li>
+                    <li class="amenity"><span aria-hidden="true">🥾</span><strong data-i18n="amen.guide">Guide on
+                            request</strong><small data-i18n="amen.guideText">Local guides for every pace</small></li>
+                </ul>
+            </div>
+        </section>
+
         <section id="reviews" class="section">
             <div class="container">
                 <div class="section-header">
-                    <h2 data-i18n="reviews.title">Guest Reviews</h2>
-                    <p data-i18n="reviews.subtitle">What travelers say about Casa Zitouna</p>
+                    <span class="eyebrow" data-i18n="reviews.eyebrow">Guest Reviews</span>
+                    <h2 data-i18n="reviews.title">Travelers remember the welcome</h2>
+                    <p data-i18n="reviews.subtitle">Quiet nature, generous meals and Soufian's thoughtful hosting come
+                        up again and again.</p>
                 </div>
 
+                <!-- Guest reviews are quoted in their original language and are not translated. -->
+                <figure class="featured-quote" lang="en" dir="ltr">
+                    <blockquote>
+                        “I can't say enough good things about this place. The photos don't do it justice. Soufian's
+                        natural hospitality makes things all the way better.”
+                    </blockquote>
+                    <figcaption>
+                        <span class="avatar avatar-faical" aria-hidden="true"></span>
+                        <span>Faiçal · Miami, Florida <span class="stars" aria-label="5 out of 5 stars">★★★★★</span></span>
+                    </figcaption>
+                </figure>
+
                 <div class="review-grid">
-                    <article class="card review-card">
+                    <article class="card review-card" lang="en" dir="ltr">
                         <div class="review-top">
                             <div class="avatar avatar-shirley" aria-hidden="true"></div>
                             <div class="review-meta">
                                 <strong>Shirley</strong>
                                 <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
                             </div>
-                            <time data-i18n="review.shirley.location">Ellesmere Port, United Kingdom</time>
+                            <span class="review-place">Ellesmere Port, United Kingdom</span>
                         </div>
-                        <p class="review-text" data-i18n="review.shirley.text">
-                            Beautiful location and hospitality was amazing, felt totally relaxed and would recommend to
-                            anyone who wants a quiet experience, will definitely go again on my next trip to Morocco and
-                            recommend to friends, thank you.
-                        </p>
+                        <p class="review-text">Beautiful location and hospitality was amazing, felt totally relaxed and
+                            would recommend to anyone who wants a quiet experience, will definitely go again on my next
+                            trip to Morocco and recommend to friends, thank you.</p>
                     </article>
 
-                    <article class="card review-card">
+                    <article class="card review-card" lang="fr" dir="ltr">
                         <div class="review-top">
                             <div class="avatar avatar-vincent" aria-hidden="true"></div>
                             <div class="review-meta">
                                 <strong>Vincent</strong>
                                 <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
                             </div>
-                            <time data-i18n="review.vincent.location">Argenton-sur-Creuse, France</time>
+                            <span class="review-place">Argenton-sur-Creuse, France</span>
                         </div>
-                        <p class="review-text" data-i18n="review.vincent.text">
-                            Nous sommes très bien accueillis par Soufian, qui est très prévenant et soucieux de votre
-                            confort. Les repas sont délicieux et l'endroit confortable. À recommander.
-                        </p>
+                        <p class="review-text">Nous sommes très bien accueillis par Soufian, qui est très prévenant et
+                            soucieux de votre confort. Les repas sont délicieux et l'endroit confortable. À
+                            recommander.</p>
                     </article>
 
-                    <article class="card review-card">
+                    <article class="card review-card" lang="en" dir="ltr">
                         <div class="review-top">
                             <div class="avatar avatar-faical" aria-hidden="true"></div>
                             <div class="review-meta">
                                 <strong>Faiçal</strong>
                                 <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
                             </div>
-                            <time data-i18n="review.faical.location">Miami, Florida</time>
+                            <span class="review-place">Miami, Florida</span>
                         </div>
-                        <p class="review-text" data-i18n="review.faical.text">
-                            I can't say enough good things about this place. The photos don't do it justice. It's very
-                            comfy. Soufian's natural hospitality makes things all the way better. He is very kind,
-                            helpful and tactful as well. He loves cooking for people and makes delicious dishes. The
-                            breakfast was also a real treat. Don't hesitate to book this place. I will certainly come
-                            back often.
-                        </p>
+                        <p class="review-text">It's very comfy. He is very kind, helpful and tactful as well. He loves
+                            cooking for people and makes delicious dishes. The breakfast was also a real treat. Don't
+                            hesitate to book this place. I will certainly come back often.</p>
                     </article>
                 </div>
 
-                <div class="info-band info-band-small">
-                    <p>
-                        <strong data-i18n="reviews.tipTitle">Tip:</strong>
-                        <span data-i18n="reviews.tipText">Want your review featured? Send us a note with your booking
-                            name and travel dates.</span>
-                    </p>
+                <div class="platform-badges">
+                    <span class="score-badge" data-i18n="reviews.score">★ 5.0 from featured guests</span>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Zitouna%20Chefchaouen"
+                        target="_blank" rel="noopener" data-i18n="reviews.more">Read more reviews on Google Maps →</a>
                 </div>
             </div>
         </section>
 
-        <!-- Contact / Booking -->
-        <section id="contact" class="section">
+        <section id="location" class="section section-warm">
             <div class="container">
                 <div class="section-header">
-                    <h2 data-i18n="contact.title">Contact & Booking</h2>
-                    <p data-i18n="contact.subtitle">We reply in English, Español, Français & العربية</p>
+                    <span class="eyebrow" data-i18n="loc.eyebrow">Location &amp; Getting There</span>
+                    <h2 data-i18n="loc.title">Close to Chefchaouen, open to the mountains</h2>
+                    <p data-i18n="loc.subtitle">Arrive by bus, grand taxi or private transfer into Chefchaouen, then
+                        let us help with the final leg.</p>
+                </div>
+
+                <div class="location-grid">
+                    <div class="map-frame">
+                        <iframe title="Map of Casa Zitouna near Chefchaouen"
+                            src="https://www.google.com/maps?q=Casa%20Zitouna%20Chefchaouen&amp;output=embed"
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="transport-panel">
+                        <h3 data-i18n="loc.panelTitle">Getting here</h3>
+                        <ul class="transport-list">
+                            <li><strong data-i18n="loc.t1a">From Chefchaouen medina &amp; bus station:</strong>
+                                <span data-i18n="loc.t1b">a short local or grand taxi ride. Soufian can arrange a
+                                    pickup.</span></li>
+                            <li><strong data-i18n="loc.t2a">From Tangier (airport or city):</strong>
+                                <span data-i18n="loc.t2b">around 2.5–3.5 hours by CTM bus, grand taxi or private
+                                    transfer.</span></li>
+                            <li><strong data-i18n="loc.t3a">From Tetouan:</strong>
+                                <span data-i18n="loc.t3b">about 1.5 hours by grand taxi or bus — the easiest connection
+                                    from northern Morocco.</span></li>
+                            <li><strong data-i18n="loc.t4a">From Fès (airport or city):</strong>
+                                <span data-i18n="loc.t4b">around 4 hours by bus or private transfer.</span></li>
+                            <li><strong data-i18n="loc.t5a">For hikes:</strong>
+                                <span data-i18n="loc.t5b">leave early for Akchour and Talassemtane, especially in warm
+                                    months.</span></li>
+                        </ul>
+                        <a class="button button-primary"
+                            href="https://www.google.com/maps/dir/?api=1&amp;destination=Casa%20Zitouna%20Chefchaouen"
+                            target="_blank" rel="noopener" data-i18n="loc.directions">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow" data-i18n="contact.eyebrow">Contact &amp; Booking</span>
+                    <h2 data-i18n="contact.title">Tell us your dates</h2>
+                    <p data-i18n="contact.subtitle">We reply in English, Español, Français and العربية.</p>
                 </div>
 
                 <div class="contact-grid">
                     <div class="panel contact-card">
                         <h3>Casa Zitouna</h3>
                         <p class="address" data-i18n="contact.address">Near Chefchaouen, Morocco · Rif Mountains</p>
-                        <p class="muted" data-i18n="contact.businessType">Gîte rural · Maison d'hôtes</p>
+                        <p class="muted" data-i18n="brand.subtitle">Gîte rural · Maison d'hôtes</p>
+                        <!-- rate-note: replace with real numbers, e.g.
+                             "Rooms from €X / night · Breakfast included · Up to X guests"
+                             (and update contact.rateStrong / contact.rateText in index.js) -->
+                        <p class="rate-note"><strong data-i18n="contact.rateStrong">Breakfast included.</strong>
+                            <span data-i18n="contact.rateText">Rates vary by season, number of guests and meals —
+                                share your dates and group size for a quick quote.</span></p>
+                        <div class="contact-actions">
+                            <a class="button button-primary"
+                                href="https://wa.me/?text=Hello%20Casa%20Zitouna%2C%20I%20would%20like%20to%20ask%20about%20availability."
+                                target="_blank" rel="noopener" data-i18n="contact.whatsapp">WhatsApp Booking</a>
+                            <a class="button button-secondary" href="mailto:hello@casazitouna.com"
+                                data-i18n="contact.email">Email Us</a>
+                        </div>
                     </div>
 
                     <div class="panel contact-card">
                         <h3 data-i18n="form.title">Request your stay</h3>
-                        <form class="booking-form" action="#" method="post">
+                        <form class="booking-form" action="https://formspree.io/f/your-form-id" method="POST">
                             <label for="name" data-i18n="form.name">Name</label>
-                            <input id="name" required name="name" placeholder="Your name"
-                                data-i18n-placeholder="form.namePlaceholder" />
+                            <input id="name" required name="name" autocomplete="name" placeholder="Your name"
+                                data-i18n-placeholder="form.namePh" />
 
                             <label for="email" data-i18n="form.email">Email</label>
-                            <input id="email" required type="email" name="email" placeholder="you@example.com"
-                                data-i18n-placeholder="form.emailPlaceholder" />
+                            <input id="email" required type="email" name="email" autocomplete="email"
+                                placeholder="you@example.com" data-i18n-placeholder="form.emailPh" />
 
                             <label for="message" data-i18n="form.message">Message</label>
-                            <textarea id="message" name="message" placeholder="Dates, number of guests, questions..."
-                                data-i18n-placeholder="form.messagePlaceholder"></textarea>
+                            <textarea id="message" required name="message"
+                                placeholder="Dates, number of guests, questions..."
+                                data-i18n-placeholder="form.messagePh"></textarea>
 
+                            <input type="hidden" name="_subject" value="Casa Zitouna booking request" />
+                            <input type="hidden" name="language" value="en" />
+                            <p class="form-status" role="status" aria-live="polite"></p>
                             <button class="button button-primary" type="submit" data-i18n="form.submit">Send
                                 request</button>
                         </form>
@@ -317,18 +479,51 @@
         </section>
     </main>
 
-    <!-- Footer -->
+    <a class="whatsapp-float"
+        href="https://wa.me/?text=Hello%20Casa%20Zitouna%2C%20I%20would%20like%20to%20book%20a%20stay."
+        target="_blank" rel="noopener" aria-label="Book Casa Zitouna on WhatsApp">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor">
+            <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z" />
+        </svg>
+        <span>WhatsApp</span>
+    </a>
+
     <footer class="site-footer">
-        <div class="container">
-            <small>
-                <span data-i18n="footer.prefix">©</span>
-                <span id="year"></span>
-                <span data-i18n="footer.text">Casa Zitouna. All rights reserved.</span>
-            </small>
+        <div class="container footer-inner">
+            <small>© <span id="year"></span> <span data-i18n="footer.rights">Casa Zitouna. All rights
+                    reserved.</span></small>
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none"
+                        stroke="currentColor" stroke-width="1.8">
+                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                    </svg>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">
+                        <path
+                            d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.86.24-1.45 1.48-1.45h1.57V4.47A21 21 0 0 0 14.27 4.4c-2.27 0-3.82 1.39-3.82 3.93v2.17H7.9v3h2.55V21h3.05z" />
+                    </svg>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Zitouna%20Chefchaouen"
+                    target="_blank" rel="noopener" aria-label="Google Maps">
+                    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none"
+                        stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z" />
+                        <circle cx="12" cy="9.5" r="2.5" />
+                    </svg>
+                    <span>Google Maps</span>
+                </a>
+            </div>
         </div>
     </footer>
 
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
 </body>
 
 </html>
